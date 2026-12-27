@@ -36,7 +36,7 @@ One script tag that carries the key and one element then add a chat to any page,
 
 `mcp` is the address of your MCP server. Leave it out for a chat that does not read your site's data, since an address with no MCP server behind it fails every question.
 
-Explore, the TensorPass app's list of suggested sites, lists your site once your domain states the key. Publish this line in `https://<domain>/.well-known/tensorpass-site.txt`, which is `public/.well-known/tensorpass-site.txt` in most stacks, or in a TXT record named `_tensorpass.<domain>`:
+Explore, the TensorPass app's list of suggested sites, lists your site once your domain states the key. Explore lists only sites on a domain of their own. Sites on shared-host domains such as "vercel.app", "github.io", "netlify.app" and "pages.dev" are not listed in Explore. This restriction affects Explore discovery only; a site key on a shared-host site still works for AI Connect. Publish this line in "https://<domain>/.well-known/tensorpass-site.txt", which is "public/.well-known/tensorpass-site.txt" in most stacks, or in a TXT record named "_tensorpass.<domain>":
 
 ```text
 tensorpass-key=tpk_...
