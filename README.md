@@ -41,8 +41,7 @@ Explore, the TensorPass app's list of suggested sites, lists eligible sites once
 ```text
 tensorpass-key=tpk_...
 ```
-
-Until TensorPass finds the line, the key's page at https://plan.tensorpass.app/sites shows the tag Waiting for the domain. [The site key](#the-site-key) gives the check.
+[The site key](#the-site-key) gives the check.
 
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/tensorpass/aiconnect/tree/main/examples/web-components?file=index.html)
 
