@@ -35,7 +35,7 @@ Read the project's `package.json`. If it depends on `openai`, `@anthropic-ai/sdk
 2. Set up the site key before you write the client. Every site needs one. From version 0.1.25 of the SDK the key turns on four things for the site:
 
    - **The free answers**: a visitor who has neither AI Wallet nor a signed in account gets 3 answers in 24 hours on the site, then the invitation to sign in.
-  - **Continue with TensorPass** in the connect window, beside Continue with OpenRouter.
+   - **Continue with TensorPass** in the connect window, beside Continue with OpenRouter.
    - **The listing in Explore**, the suggestions of sites in the TensorPass app. Explore lists only sites on a domain of their own. Sites on shared-host domains such as `vercel.app`, `github.io`, `netlify.app` and `pages.dev` are excluded. This affects Explore discovery only; the site key still works for AI Connect on these domains.
    - **The connector**: TensorPass's connector for Claude and ChatGPT reaches the site's MCP tools at the address the page announces with the key.
 
